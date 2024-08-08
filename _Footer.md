@@ -1,1 +1,1 @@
-## [Sounds](https://github.com/CallVDois/DayNightPvP/wiki/Sounds)
+# [Sounds](https://github.com/CallVDois/DayNightPvP/wiki/Sounds)
