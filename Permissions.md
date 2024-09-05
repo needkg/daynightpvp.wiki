@@ -1,4 +1,4 @@
-# Permissions
+# Admin Permissions
 
 - **`dnp.admin`**
   - Description: Grants access to the `/dnp` command.
