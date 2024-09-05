@@ -1,4 +1,5 @@
-# Welcome to the DayNightPvP Wiki!
+# Welcome!
+## Welcome to the DayNightPvP Wiki!
 
 Explore the following sections to get the most out of DayNightPvP:
 
