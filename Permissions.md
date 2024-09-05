@@ -2,6 +2,8 @@
 
 - **`dnp.admin`**
   - Description: Grants access to the `/dnp` command.
+
+# User Permissions
   
 - **`dnp.losemoney.<percentage>`**
   - Description: Specifies the percentage of money the user will lose upon death.
