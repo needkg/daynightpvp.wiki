@@ -1,0 +1,1 @@
+To download DayNightPvP, visit [spigotmc.org](https://www.spigotmc.org/resources/daynightpvp-dynamic-pvp-for-day-night.102250/)
