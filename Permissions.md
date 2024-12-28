@@ -5,7 +5,7 @@
 
 # User Permissions
   
-- **`dnp.losemoney.<percentage>`**
+- **`dnp.losemoney.<1-100>`**
   - Description: Specifies the percentage of money the user will lose upon death.
   - Example: `dnp.losemoney.10` (The user will lose 10% of their money.)
 
