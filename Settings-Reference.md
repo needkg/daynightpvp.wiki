@@ -55,6 +55,8 @@ pvp:
   # Sets when players can fight each other. The value cycle allows combat only at night, the value always allows it at any time and the value never forbids it.
   # Accepted values: cycle, always, never
   mode: cycle
+  # When true, a potion, an arrow or a fire charge fired by a dispenser does not hurt players while combat is off in this world, and never hurts a player who is protected or immune. When false, dispensers always hurt players. Players who fire at each other are not affected by this setting.
+  block-traps: true
 
   keep:
     # The percentage of hotbar stacks a player keeps when killed by another player. The other stacks drop where the player died.
@@ -204,7 +206,7 @@ config-version: 2
 # When true, administrators are told when they join if a newer version of the plugin is available.
 update-checker: true
 
-# The language of the plugin's messages. Use en-US, pt-BR or the name of any file you add to lang/<code>.yml.
+# The language of the plugin's messages. Use en-US, pt-BR, es-ES, ru-RU or the name of any file you add to lang/<code>.yml.
 language: en-US
 
 # The leaderboard of kills and deaths between players. Use /dnp top to see it.

@@ -41,7 +41,7 @@ Every setting shows its current value, where the value comes from, and its minim
 
 When the menu needs a value, it closes the chest and sends messages that say what to type, with examples. What you type is not sent to the other players. If the value is not accepted, the plugin explains why and you can try again. You have 60 seconds to answer.
 
-To cancel, click the red **[Cancel]** text in the chat, or type the word `cancel`. The word of the active language works as well, for example `cancelar` in Brazilian Portuguese. The menu then opens again and nothing is changed. If the 60 seconds pass, nothing is changed either, and you can open the menu again with `/dnp`. The request also ends when you leave the game or open the menu again.
+To cancel, click the red **[Cancel]** text in the chat, or type the word `cancel`. The word of the active language works as well, for example `cancelar` in Brazilian Portuguese and Spanish or `отмена` in Russian. The menu then opens again and nothing is changed. If the 60 seconds pass, nothing is changed either, and you can open the menu again with `/dnp`. The request also ends when you leave the game or open the menu again.
 
 - **Sound names** may be typed with or without `minecraft:`, for example `entity.chicken.ambient`. To see the sounds that exist, type `/playsound ` in the chat without sending it and press the Tab key. The volume and the pitch of each sound are separate settings.
 - **Names of profiles and tiers** become file names. Use only lowercase letters, digits, hyphens and underscores, without spaces, with up to 32 characters, and a name that is not already in use.

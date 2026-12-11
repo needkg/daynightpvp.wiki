@@ -10,7 +10,7 @@ plugins/DayNightPvP/
   profiles/default.yml  reusable settings (create more profiles as you like)
   worlds/<world>.yml    one file per managed world; the file existing = world managed
   tiers/<name>.yml      perks for players holding dnp.tier.<name> (an example vip.yml is created whenever the tiers/ folder is missing)
-  lang/<code>.yml       messages (en-US, pt-BR; add your own)
+  lang/<code>.yml       messages (en-US, pt-BR, es-ES, ru-RU; add your own)
   data/state.yml        internal; restores game rules when custom day length is turned off
   data/dnp.db           the leaderboard, when it uses SQLite
 ```
