@@ -9,7 +9,7 @@ plugins/DayNightPvP/
   config.yml            language, update checker, leaderboard and database
   profiles/default.yml  reusable settings (create more profiles as you like)
   worlds/<world>.yml    one file per managed world; the file existing = world managed
-  ranks/<name>.yml      perks for players holding dnp.rank.<name> (an example vip.yml is created whenever the ranks/ folder is missing)
+  tiers/<name>.yml      perks for players holding dnp.tier.<name> (an example vip.yml is created whenever the tiers/ folder is missing)
   lang/<code>.yml       messages (en-US, pt-BR; add your own)
   data/state.yml        internal; restores game rules when custom day length is turned off
   data/dnp.db           the leaderboard, when it uses SQLite
@@ -28,7 +28,7 @@ notify:
     enabled: true
 ```
 
-The value of every setting is chosen in this order: the world file, then the profile, then the built-in default. A rank can also change a few settings for the players who hold it: see [[Ranks]].
+The value of every setting is chosen in this order: the world file, then the profile, then the built-in default. A tier can also change a few settings for the players who hold it: see [[Tiers]].
 
 Invalid values fall back to the next level and the log tells you the file, the path and the valid range. The plugin never disables itself because of a bad configuration.
 

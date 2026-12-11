@@ -20,5 +20,5 @@ Players who are not administrators can type `/dnp` to see the phase, the combat 
 
 - Make days and nights last any time you want, change when the night starts, or choose the notifications in the [[Menu]], or read the matching entries in the [[Settings Reference]].
 - Decide how sleeping works in your worlds: [[Sleeping]].
-- Give perks to your VIPs: [[Ranks]].
-- Add the Nether or another world without a clock: see "How worlds, profiles and ranks relate" in the [[Menu]].
+- Give perks to your VIPs: [[Tiers]].
+- Add the Nether or another world without a clock: see "How worlds, profiles and tiers relate" in the [[Menu]].

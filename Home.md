@@ -16,7 +16,7 @@ Using an older version (1.x)? See [[Documentation for 1.x|Legacy-1.x]]. To move 
 ## Features
 
 - [[Sleeping]]: choose whether sleeping makes the night pass, how many players must be asleep and whether the night passes under a title.
-- [[Ranks]]: perks for VIPs and other groups.
+- [[Tiers]]: perks for VIPs and other groups.
 - [[Leaderboard]]: kills and deaths between players, by world, by week and for all time.
 - [[Commands]] and [[Permissions]].
 - [[PlaceholderAPI]], [[WorldGuard]] and other [[Integrations]].

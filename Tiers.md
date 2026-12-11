@@ -1,9 +1,9 @@
-# Ranks
+# Tiers
 
-A rank overrides a few per-player settings for whoever holds the permission `dnp.rank.<name>` (give it to a group in your permissions plugin). The file name of a rank must be in lowercase, for example `ranks/vip.yml`: a file such as `VIP.yml` is ignored and a warning in the server log asks you to rename it. You can also create and change ranks in the [[Menu]]. Only `pvp.keep.*` (including `pvp.keep.split-stacks`) and `protection.respawn-seconds` can be set in a rank; the rank with the highest `priority` wins as a whole, and anything it leaves out falls back to the world. Resolution: rank, then world file, profile and default. `ranks.enabled: false` turns ranks off in a world.
+A tier overrides a few per-player settings for whoever holds the permission `dnp.tier.<name>` (give it to a group in your permissions plugin). The file name of a tier must be in lowercase, for example `tiers/vip.yml`: a file such as `VIP.yml` is ignored and a warning in the server log asks you to rename it. You can also create and change tiers in the [[Menu]]. Only `pvp.keep.*` (including `pvp.keep.split-stacks`) and `protection.respawn-seconds` can be set in a tier; the tier with the highest `priority` wins as a whole, and anything it leaves out falls back to the world. Resolution: tier, then world file, profile and default. `tiers.enabled: false` turns tiers off in a world.
 
 ```yaml
-# ranks/vip.yml
+# tiers/vip.yml
 priority: 10
 pvp:
   keep:

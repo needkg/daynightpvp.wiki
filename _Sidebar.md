@@ -9,7 +9,7 @@
 **Features**
 
 - [[Sleeping]]
-- [[Ranks]]
+- [[Tiers]]
 - [[Leaderboard]]
 - [[Sounds]]
 

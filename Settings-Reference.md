@@ -2,7 +2,7 @@
 
 ## profiles/default.yml
 
-This is the file that the plugin creates on the first start. It lists every setting with its accepted values and its default, and the comments explain what each one does. The same settings can be written in a profile, in a world file or, for a few of them, in a rank, and the [[Menu]] shows all of them.
+This is the file that the plugin creates on the first start. It lists every setting with its accepted values and its default, and the comments explain what each one does. The same settings can be written in a profile, in a world file or, for a few of them, in a tier, and the [[Menu]] shows all of them.
 
 A setting you leave out uses the value of the next level: the world file, then the profile, then the built-in default (see [[Configuration]]).
 
@@ -178,9 +178,9 @@ death-penalty:
   # Accepted values: 0.0 or more
   max-amount: 0.0
 
-# RANKS: perks from ranks/<name>.yml, given by the permission dnp.rank.<name>
-ranks:
-  # When true, players who have the permission of a rank (dnp.rank.<name>) receive its benefits in this world. When false, ranks are ignored here and every player uses the values of the world itself.
+# TIERS: perks from tiers/<name>.yml, given by the permission dnp.tier.<name>
+tiers:
+  # When true, players who have the permission of a tier (dnp.tier.<name>) receive its benefits in this world. When false, tiers are ignored here and every player uses the values of the world itself.
   enabled: true
 
 # LEADERBOARD: how kills and deaths between players are counted
