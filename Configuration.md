@@ -1,73 +1,47 @@
-# Day/Night Duration Settings
-- **day-night-duration:**
-  - **enabled:** Enables custom day/night duration.
-    - Type: `Boolean` (Default: `false`)
-  - **day-duration:** Duration of the day in seconds.
-    - Type: `Integer` (Range: `1 - 86400`, Default: `600`)
-  - **night-duration:** Duration of the night in seconds.
-    - Type: `Integer` (Range: `1 - 86400`, Default: `600`)
+# Configuration
 
-# Automatic PvP Settings
-- **automatic-pvp:**
-  - **enabled:** Enables automatic PvP.
-    - Type: `Boolean` (Default: `true`)
-  - **day-end:** Time in ticks when the day ends.
-    - Type: `Integer` (Range: `1 - 24000`, Default: `12000`)
+You can change every setting in the [[Menu]] by clicking, or edit the files by hand and type `/dnp reload`. The list of every setting is in the [[Settings Reference]].
 
-# BossBar Settings
-- **boss-bar:**
-  - **time-remaining:** Shows time remaining until day/night starts.
-    - Type: `Boolean` (Default: `true`)
+## Files
 
-# Automatic Difficulty Settings
-- **automatic-difficulty:**
-  - **enabled:** Enables automatic difficulty change.
-    - Type: `Boolean` (Default: `false`)
-  - **day:** Difficulty level during the day.
-  - **night:** Difficulty level during the night.
-    - Type: `String` (Values: `PEACEFUL`, `EASY`, `NORMAL`, `HARD`)
+```
+plugins/DayNightPvP/
+  config.yml            language, update checker, leaderboard and database
+  profiles/default.yml  reusable settings (create more profiles as you like)
+  worlds/<world>.yml    one file per managed world; the file existing = world managed
+  ranks/<name>.yml      perks for players holding dnp.rank.<name> (an example vip.yml is created whenever the ranks/ folder is missing)
+  lang/<code>.yml       messages (en-US, pt-BR; add your own)
+  data/state.yml        internal; restores game rules when custom day length is turned off
+  data/dnp.db           the leaderboard, when it uses SQLite
+```
 
-# PvP Settings
-- **pvp-settings:**
-  - **keep-inventory-when-killed-by-player:** Keeps items on death by player.
-    - Type: `Boolean` (Default: `false`)
+## Worlds and profiles
 
-# Notification Settings
-- **notify-players:**
-  - **chat:**
-    - **day-night-starts:** Alerts when day or night starts.
-    - **hit-another-player-during-day:** Alerts that combat is disabled during the day.
-      - Type: `Boolean` (Default: `true`)
-  - **title:**
-    - **enabled:** Enables title notifications.
-      - Type: `Boolean` (Default: `true`)
-    - **fade-in:** Duration for the title fade-in effect.
-    - **stay:** Duration the title remains on screen.
-    - **fade-out:** Duration for the title fade-out effect.
-      - Type: `Integer` (20 = 1 second)
-  - **sound:**
-    - **enabled:** Enables sound notifications.
-      - Type: `Boolean`
-    - **day:**
-      - **sound:** Sound played during the day.
-        - Type: `String` (See [sound options](https://github.com/CallVDois/DayNightPvP/wiki/Sounds) for details)
-      - **volume:** Volume of the sound.
-        - Type: `Float` (Range: `0.0 - 1.0`, Default: `1.0`)
-    - **night:**
-      - **sound:** Sound played during the night.
-        - Type: `String` (See [sound options](https://github.com/CallVDois/DayNightPvP/wiki/Sounds) for details)
-      - **volume:** Volume of the sound.
-        - Type: `Float` (Range: `0.0 - 1.0`, Default: `1.0`)
+A world file picks a profile and overrides only what it needs:
 
-# Vault Settings
-- **vault:**
-  - **lose-money-on-death:**
-    - **enabled:** Players lose money upon death if they have 'dnp.losemoney.<percentage>' permission.
-    - **only-at-night:** Money is lost only at night.
-    - **killer-reward-money:** The killer receives the money lost by the victim.
-      - Type: `Boolean` (Default: `true`)
+```yaml
+profile: default
+time:
+  night-starts-at: 13000
+notify:
+  boss-bar:
+    enabled: true
+```
 
-# GriefPrevention Settings
-- **grief-prevention:**
-  - **pvp-in-land:** Allows PvP to continue inside GriefPrevention land if combat started outside.
-    - Type: `Boolean` (Default: `false`)
+The value of every setting is chosen in this order: the world file, then the profile, then the built-in default. A rank can also change a few settings for the players who hold it: see [[Ranks]].
+
+Invalid values fall back to the next level and the log tells you the file, the path and the valid range. The plugin never disables itself because of a bad configuration.
+
+## Messages
+
+Messages use `&` color codes and `&#RRGGBB` hex colors. The files in `lang/` are nested by context (`phase.day.chat`, `commands.help.title`, and so on). A language you add yourself uses the English text for any message it leaves out.
+
+Sounds are registry keys such as `minecraft:entity.ghast.ambient`: see [[Sounds]].
+
+## Order in which each hit is checked
+
+The first rule that decides wins: attacker immune, victim immune, victim protected, attacker bypass, WorldGuard day flag, world phase, GriefPrevention claim.
+
+## Worlds without a clock
+
+The Nether and similar worlds have no day and night of their own. They can follow the phase of another world with `time.follow-world`. When you add one in the [[Menu]], the plugin makes it follow the first managed world that has a clock; if there is none, it sets `pvp.mode` to `always` for it.
