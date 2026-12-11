@@ -22,4 +22,5 @@ database:
 - Every result is stored with its world, so the leaderboard of one world and the one of all worlds both work.
 - If the database cannot be reached, only the leaderboard stops; the rest of the plugin keeps working and the log says why.
 - The SQLite and MySQL drivers come with Spigot and Paper, so nothing is downloaded.
+- Administrators manage the results with `/dnp ranking reset`, `remove` and `restore` (see [[Commands]]). Deleting asks for confirmation: in the game you click the **Confirm** button, and in the console you type the word `confirm` at the end of the command.
 - `/dnp top` shows the ten best players of this week. Type `all` for all time, the name of a world to see only that world, or the name of a player to see the kills and deaths of that player in each world and in total. Anyone who has `dnp.top` can use it.

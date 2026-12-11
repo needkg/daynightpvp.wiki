@@ -7,7 +7,7 @@ Settings are changed in the [[Menu]]. The commands below are for information, fo
 | `/dnp` | Administrators (`dnp.admin`) in the game | Opens the menu |
 | `/dnp` | The console | Shows the help |
 | `/dnp` | Other players who have `dnp.status` | Shows the status of the world they are in |
-| `/dnp help` | Administrators and the console | Lists the commands |
+| `/dnp help` | Administrators and the console | Lists the commands, one line each, showing only how to type them |
 | `/dnp status [world]` | Administrators and the console | Shows the phase, the combat state and the time left of every managed world, or of the world you name |
 | `/dnp status` | Other players who have `dnp.status` | Shows the status of the world they are in; a world name typed after it is ignored |
 | `/dnp reload` | Administrators and the console | Reads the configuration, profiles, worlds, tiers and language files again, and creates the default files that were deleted |
@@ -15,9 +15,11 @@ Settings are changed in the [[Menu]]. The commands below are for information, fo
 | `/dnp why [player]` | Administrators in the game | Turns on or off a monitor that shows in your chat the reason why each hit between players was blocked or allowed. A player name shows only the hits of that player. See [The hit monitor](#the-hit-monitor) |
 | `/dnp top [week\|all] [world]` | Administrators and players who have `dnp.top` | Shows the ten best players of the leaderboard, for this week or all time, in every world or in the world you name |
 | `/dnp top <player>` | Administrators and players who have `dnp.top` | Shows the kills and deaths of a player in each world and in total. A single word that is not `week`, `all` or the name of a managed world is read as a player |
-| `/dnp ranking reset <week\|all> [world] [confirm]` | Administrators and the console | Deletes the results of this week or of all time, in every world or in one. Without `confirm` it only explains what would be deleted |
-| `/dnp ranking remove <player> [confirm]` | Administrators and the console | Deletes the results of a player and stops counting them, for example after cheating |
+| `/dnp ranking reset <week\|all> [world]` | Administrators and the console | Deletes the results of this week or of all time, in every world or in one. It first explains what would be deleted and asks you to confirm (see below) |
+| `/dnp ranking remove <player>` | Administrators and the console | Deletes the results of a player and stops counting them, for example after cheating. It asks you to confirm first (see below) |
 | `/dnp ranking restore <player>` | Administrators and the console | Counts a removed player again; the deleted results do not come back |
+
+Deleting results cannot be undone, so `ranking reset` and `ranking remove` ask you to confirm. In the game the warning ends with a green **Confirm** button: click it to run the command. In the console, type the same command again with the word `confirm` at the end, for example `/dnp ranking reset week confirm`. If you leave out a required word, such as the player's name, the plugin explains only the command you typed.
 
 A player's status has one labelled line each for the phase, the combat state and the time left, and does not show world names. In a world that the plugin does not manage it says that the world has no day and night rule. A managed world that has no day and night of its own and follows no other world shows only the combat line.
 
